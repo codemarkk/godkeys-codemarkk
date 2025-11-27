@@ -1,0 +1,8 @@
+{
+  "name": "Godkeys",
+  "description": "Shortcut management",
+  "uuid": "godkeys@codemarkk",
+  "shell-version": [
+    "46"
+  ]
+}
