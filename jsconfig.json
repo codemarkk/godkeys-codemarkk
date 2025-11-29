@@ -1,0 +1,31 @@
+{
+  "compilerOptions": {
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "target": "ES2022",
+    "lib": ["ES2022"],
+    "checkJs": true,
+    "allowJs": true,
+    "noEmit": true,
+    "strict": false,
+
+    "baseUrl": ".",
+    "paths": {
+      "resource:///org/gnome/shell/*": ["./vendor/gjs-types/gnome-shell/src/*"],
+      "gnome-shell": [".vendor/gjs-types/gnome-shell/src/*"],
+
+      "gi://Gio": ["./vendor/gjs-types/gio-2.0/"],
+      "gi://GLib": ["./vendor/gjs-types/glib-2.0/"],
+      "gi://GObject": ["./vendor/gjs-types/gobject-2.0/"],
+
+      "gi://Shell": ["./vendor/gjs-types/shell-17/"],
+      "gi://Meta": ["./vendor/gjs-types/meta-17/"],
+      "gi://St": ["./vendor/gjs-types/st-17/"],
+
+      "gi://*": ["./vendor/gjs-types/*"]
+    },
+    "typeRoots": ["./vendor/gjs-types/**/*"]
+  },
+  "include": ["src/**/*", "*.js"],
+  "exclude": ["vendor", "node_modules"]
+}
